@@ -2,11 +2,11 @@
 
 [Русская версия](README.md) · **English**
 
-Projects completed during the **Data Scientist Plus** program at [Yandex Practicum](https://practicum.yandex.ru/) (2025–2026): from SQL and exploratory analysis to classical machine learning and putting models into production.
+Projects completed during the **Data Scientist Plus** program at [Yandex Practicum](https://practicum.yandex.ru/) (2025–2026): from SQL and exploratory analysis to classical machine learning, putting models into production and fine-tuning transformers.
 
 **Author:** Aleksandr Shmaruk
 
-**Stack:** Python · pandas · NumPy · SQL (PostgreSQL) · scikit-learn · CatBoost · LightGBM · XGBoost · Optuna · SHAP · statsmodels · matplotlib · seaborn · PySpark · Apache Airflow · MLflow · S3
+**Stack:** Python · pandas · NumPy · SQL (PostgreSQL) · scikit-learn · CatBoost · LightGBM · XGBoost · Optuna · SHAP · statsmodels · matplotlib · seaborn · PySpark · Apache Airflow · MLflow · S3 · PyTorch · Hugging Face Transformers
 
 ## SQL
 
@@ -51,6 +51,12 @@ Projects completed during the **Data Scientist Plus** program at [Yandex Practic
 | [Fraud detection with MLflow experiment tracking](05-mlops-data-engineering/fraud-detection-mlflow) | Experiments and Model Registry in MLflow |
 | [Batch feature pipeline in Airflow](05-mlops-data-engineering/batch-features-airflow) | Reproducible, leak-free features |
 | [Dark store weekly sales forecast with batch inference in Airflow](05-mlops-data-engineering/darkstore-sales-forecast) | R² = 0.977, model in S3, inference DAG |
+
+## Deep Learning & NLP
+
+| Project | Key result |
+|---|---|
+| [Named entity recognition with BERT: how much labeled data is enough](06-deep-learning-nlp/ner-bert-wikiann) | F1 0.03 → 0.46 → 0.81 with 0 / 100 / 1,000 labeled examples |
 
 ## About this repository
 

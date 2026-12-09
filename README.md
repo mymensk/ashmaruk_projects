@@ -2,11 +2,11 @@
 
 **Русский** · [English version](README.en.md)
 
-Проекты, выполненные во время обучения на курсе «Data Scientist Plus» в [Яндекс Практикуме](https://practicum.yandex.ru/) (2025–2026): от SQL и исследовательского анализа до классического машинного обучения и вывода моделей в продакшен.
+Проекты, выполненные во время обучения на курсе «Data Scientist Plus» в [Яндекс Практикуме](https://practicum.yandex.ru/) (2025–2026): от SQL и исследовательского анализа до классического машинного обучения, вывода моделей в продакшен и дообучения трансформеров.
 
 **Автор:** Александр Шмарук
 
-**Стек:** Python · pandas · NumPy · SQL (PostgreSQL) · scikit-learn · CatBoost · LightGBM · XGBoost · Optuna · SHAP · statsmodels · matplotlib · seaborn · PySpark · Apache Airflow · MLflow · S3
+**Стек:** Python · pandas · NumPy · SQL (PostgreSQL) · scikit-learn · CatBoost · LightGBM · XGBoost · Optuna · SHAP · statsmodels · matplotlib · seaborn · PySpark · Apache Airflow · MLflow · S3 · PyTorch · Hugging Face Transformers
 
 ## SQL
 
@@ -52,9 +52,15 @@
 | [Пайплайн батч-признаков в Airflow](05-mlops-data-engineering/batch-features-airflow) | Airflow, PostgreSQL, S3, pandas | Воспроизводимые признаки без утечки из будущего |
 | [Прогноз продаж дарксторов с батч-инференсом в Airflow](05-mlops-data-engineering/darkstore-sales-forecast) | CatBoost, Airflow, PostgreSQL, S3, PSI | R² = 0,977, модель в S3, DAG инференса |
 
+## Глубокое обучение и NLP
+
+| Проект | Стек | Ключевой результат |
+|---|---|---|
+| [Распознавание именованных сущностей на BERT: сколько разметки нужно](06-deep-learning-nlp/ner-bert-wikiann) | PyTorch, Hugging Face (transformers, datasets), seqeval | F1 0,03 → 0,46 → 0,81 при 0 / 100 / 1000 примерах |
+
 ## Как устроен репозиторий
 
 - Каждый проект лежит в отдельной папке со своим README: задача, ход работы, результат, стек.
 - Ноутбуки сохранены с выводами ячеек, так что графики и таблицы видны прямо на GitHub.
-- Датасеты, тексты заданий и комментарии ревьюеров не публикуются — по правилам Яндекс Практикума.
+- Учебные датасеты, тексты заданий и комментарии ревьюеров не публикуются — по правилам Яндекс Практикума.
 - Доступы к базам данных и S3 в коде берутся из переменных окружения.
