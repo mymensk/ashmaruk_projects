@@ -6,7 +6,7 @@
 
 **Автор:** Александр Шмарук
 
-**Стек:** Python · pandas · NumPy · SQL (PostgreSQL) · scikit-learn · CatBoost · LightGBM · XGBoost · Optuna · SHAP · statsmodels · matplotlib · seaborn · PySpark · Apache Airflow · MLflow · S3 · PyTorch · Hugging Face Transformers
+**Стек:** Python · pandas · NumPy · SQL (PostgreSQL) · scikit-learn · CatBoost · LightGBM · XGBoost · Optuna · SHAP · statsmodels · matplotlib · seaborn · PySpark · Apache Airflow · MLflow · S3 · implicit · PyTorch · Hugging Face Transformers
 
 ## SQL
 
@@ -42,6 +42,7 @@
 | [Определение возрастной группы пользователя по цифровому следу](04-machine-learning/user-age-prediction) | Python, pandas, scikit-learn, phik, joblib | Многоклассовая модель по поведенческим признакам |
 | [Прогноз отмен бронирования в сети отелей](04-machine-learning/hotel-cancellation-prediction) | Python, pandas, SQLAlchemy, LightGBM, CatBoost, Optuna, SHAP, scikit-learn | Доля отмен ≤ 10%, прирост IR ≥ 50% |
 | [Прогноз риска задержки доставки заказа](04-machine-learning/delivery-delay-prediction) | Python, pandas, scikit-learn (KMeans), CatBoost, phik | ROC-AUC = 0,768 (цель > 0,75) |
+| [Рекомендательная система для книжного сервиса: сравнение четырёх подходов](04-machine-learning/book-recommender-models) | Python, pandas, SciPy, scikit-learn (TF-IDF), implicit (ALS) | Item-based CF: NDCG@10 = 0,221, в 4,8 раза выше baseline |
 
 ## MLOps и Data Engineering
 

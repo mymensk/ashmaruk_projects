@@ -6,7 +6,7 @@ Projects completed during the **Data Scientist Plus** program at [Yandex Practic
 
 **Author:** Aleksandr Shmaruk
 
-**Stack:** Python · pandas · NumPy · SQL (PostgreSQL) · scikit-learn · CatBoost · LightGBM · XGBoost · Optuna · SHAP · statsmodels · matplotlib · seaborn · PySpark · Apache Airflow · MLflow · S3 · PyTorch · Hugging Face Transformers
+**Stack:** Python · pandas · NumPy · SQL (PostgreSQL) · scikit-learn · CatBoost · LightGBM · XGBoost · Optuna · SHAP · statsmodels · matplotlib · seaborn · PySpark · Apache Airflow · MLflow · S3 · implicit · PyTorch · Hugging Face Transformers
 
 ## SQL
 
@@ -42,6 +42,7 @@ Projects completed during the **Data Scientist Plus** program at [Yandex Practic
 | [Predicting user age group from digital footprint](04-machine-learning/user-age-prediction) | Multiclass model on behavioral features |
 | [Hotel booking cancellation prediction](04-machine-learning/hotel-cancellation-prediction) | Cancellations ≤ 10%, Incremental Revenue ≥ +50% |
 | [Delivery delay risk prediction](04-machine-learning/delivery-delay-prediction) | ROC-AUC = 0.768 (target > 0.75) |
+| [Book recommender system: comparing four approaches](04-machine-learning/book-recommender-models) | Item-based CF: NDCG@10 = 0.221, 4.8× the popularity baseline |
 
 ## MLOps & Data Engineering
 
